@@ -1,0 +1,9 @@
+.todoHeading {
+  font-weight: 900;
+  font-size: 55px;
+  margin-bottom: 40px;
+  color: #2D2A26;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 4px 4px 0px #FFE66D, 8px 8px 0px #FF6B6B; /* Stacked retro shadow */
+}
